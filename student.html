@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusFoodLink – Student</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="card student-card">
+        <div class="header-row">
+          <h2>Welcome Student!</h2>
+          <a href="index.html" class="btn btn-sm logout-btn">Log out</a>
+        </div>
+
+    <div class="box">Meal plan balance: $42.50</div>
+
+    <div class="box status-box">
+      Active Order Status:<br>Pending
+    </div>
+
+    <!-- Vendor tabs (CSS-only, no JavaScript) -->
+    <div class="tabs">
+      <input type="radio" name="vendor" id="tab1">
+      <input type="radio" name="vendor" id="tab2" checked>
+      <input type="radio" name="vendor" id="tab3">
+
+      <div class="tab-labels">
+        <label for="tab1">Vendor1</label>
+        <label for="tab2">Vendor2</label>
+        <label for="tab3">Vendor3</label>
+      </div>
+
+      <div class="tab-panel" id="panel1">
+        <div class="menu-item">Burger $7.25 <button class="btn btn-sm">Order</button></div>
+        <div class="menu-item">Fries $3.00 <button class="btn btn-sm">Order</button></div>
+      </div>
+
+      <div class="tab-panel" id="panel2">
+        <div class="menu-item">Chicken bowl $8.50 <button class="btn btn-sm">Order</button></div>
+        <div class="menu-item">Salad $6.00 <button class="btn btn-sm">Order</button></div>
+      </div>
+
+      <div class="tab-panel" id="panel3">
+        <div class="menu-item">Coffee $2.50 <button class="btn btn-sm">Order</button></div>
+        <div class="menu-item">Bagel $3.25 <button class="btn btn-sm">Order</button></div>
+      </div>
+    </div>
+
+    <div class="box" style="padding:4px;">Cart:</div>
+    <div class="cart-row"><span>Chicken bowl $8.50</span><span>2x</span></div>
+
+    <div class="total">Total: $17</div>
+
+    <div class="actions">
+      <button class="btn btn-sm">Clear Order</button>
+      <button class="btn btn-sm">Place Order</button>
+    </div>
+  </main>
+
+</body>
+</html>

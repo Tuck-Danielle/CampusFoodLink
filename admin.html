@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CampusFoodLink - Admin</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="styles.css" />
+    <script></script>
+  </head>
+  <body>
+
+      <main class="card admin-card">
+        <div class="page-title header-row">
+          <span>Admin Dashboard</span>
+          <a href="index.html" class="btn btn-sm logout-btn">Log out</a>
+        </div>
+  
+      <div class="admin-body">
+        <!-- Reports -->
+        <section>
+          <h2 class="section-title">Reports</h2>
+          <div class="stats">
+            <div class="box">Daily orders: 128<br>Revenue: $1,240</div>
+            <div class="box">Peak Hour &nbsp; --:--</div>
+          </div>
+        </section>
+  
+        <!-- Bar chart (placeholder) -->
+        <section>
+          <h3 class="chart-title">Order Volume by Vendor</h3>
+          <div class="bar-chart">
+            <div class="bar-group"><div class="bar a" style="height:60px"></div><div class="bar b" style="height:40px"></div></div>
+            <div class="bar-group"><div class="bar a" style="height:90px"></div><div class="bar b" style="height:70px"></div></div>
+            <div class="bar-group"><div class="bar a" style="height:120px"></div><div class="bar b" style="height:95px"></div></div>
+          </div>
+        </section>
+  
+        <!-- Line chart (Placeholder)-->
+        <section class="line-chart">
+          <h3 class="chart-title">Hourly Demand</h3>
+          <svg viewBox="0 0 200 160" preserveAspectRatio="none">
+            <polyline points="5,5 5,155 195,155" fill="none" stroke="#333" stroke-width="2"/>
+            <polyline points="10,120 50,100 90,125 130,75 180,20" fill="none" stroke="#333" stroke-width="1.5"/>
+            <polyline points="10,95 60,125 100,85 150,95 180,60" fill="none" stroke="#999" stroke-width="1.5"/>
+          </svg>
+        </section>
+  
+        <!-- Vendors -->
+        <section class="vendors-section">
+          <h2 class="section-title">Vendors</h2>
+          <table>
+            <thead>
+              <tr><th>Vendor</th><th>Orders</th><th>Avg Prep Time</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Vendor 1</td><td>40</td><td>-- min</td></tr>
+              <tr><td>Vendor 2</td><td>55</td><td>-- min</td></tr>
+              <tr><td>Vendor 3</td><td>33</td><td>-- min</td></tr>
+            </tbody>
+          </table>
+          <div class="row">
+            <select>
+              <option>Vendor</option>
+              <option>Vendor 1</option>
+              <option>Vendor 2</option>
+              <option>Vendor 3</option>
+            </select>
+            <input type="text" placeholder="Text">
+          </div>
+          <div style="margin-top:10px;">
+            <button class="btn btn-sm">Activate/Deactivate</button>
+          </div>
+        </section>
+  
+        <!-- Student balances -->
+        <section class="balances-section">
+          <h2 class="section-title">Student Balances</h2>
+          <select style="width:100%;">
+            <option>Student</option>
+            <option>Student A</option>
+            <option>Student B</option>
+          </select>
+          <div>Current Balance: $xx.xx</div>
+          <div class="row">
+            <label for="adj">Adjustment:</label>
+            <input type="text" id="adj" placeholder="Text" style="width:80px;">
+          </div>
+          <button class="btn btn-sm" style="align-self:flex-end;">Submit</button>
+        </section>
+      </div>
+    </main>
+  </body>
+  </html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusFoodLink – Vendor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card vendor-card">
+    <div class="page-title header-row">
+      <span>Vendor Dashboard</span>
+      <a href="index.html" class="btn btn-sm logout-btn">Log out</a>
+    </div>
+
+    <div class="vendor-body">
+      <div class="vendor-top">
+        <!-- Order queue (scrollable) -->
+        <div class="order-list">
+          <h3>Pending (2):</h3>
+          <div class="order-item selected">Order #<br>3 Items</div>
+          <div class="order-item">Order #<br>2 Items</div>
+
+          <h3>Preparing (1):</h3>
+          <div class="order-item">Order #<br>1 Item</div>
+
+          <h3>Ready (1):</h3>
+          <div class="order-item">Order #<br>1 Item</div>
+        </div>
+
+        <!-- Selected order detail -->
+        <div class="order-detail">
+          <div class="order-banner">Order #1042<br>Chicken bowl x1</div>
+          <div class="split-btns">
+            <button class="btn">Accept</button>
+            <button class="btn">Reject</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="vendor-bottom">
+        <!-- Inventory -->
+        <div>
+          <div class="inventory-grid">
+            <label>Item 1:</label><input type="number" value="4" min="0">
+            <label>Item 4:</label><input type="number" value="4" min="0">
+            <label>Item 2:</label><input type="number" value="4" min="0">
+            <label>:</label><input type="number" value="0" min="0">
+            <label>Item 3:</label><input type="number" value="4" min="0">
+            <label>:</label><input type="number" value="0" min="0">
+          </div>
+          <button class="btn btn-sm">Update Inventory</button>
+        </div>
+
+        <!-- Menu Editing -->
+        <div class="menu-controls">
+          <div class="row">
+            <input type="text" placeholder="Text" style="width:110px;">
+            <input type="number" value="4" min="0" style="width:50px;">
+          </div>
+          <button class="btn btn-sm">Add Menu Item</button>
+          <select style="width:160px;">
+            <option>Option 1</option>
+            <option>Option 2</option>
+          </select>
+          <button class="btn btn-sm">Remove Menu Item</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
