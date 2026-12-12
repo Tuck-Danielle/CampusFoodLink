@@ -110,3 +110,307 @@ input[type="text"], input[type="password"], input[type="number"], select {
   margin-bottom: 60px;
 }
 
+.login-card form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-card input{
+  width: 100%;
+  font-size: 14px;
+}
+
+/******* Student Dashboard *********/
+.student-card { 
+  max-width: 320px; 
+  padding: 12px; display: flex; 
+  flex-direction: column; gap: 12px; 
+}
+
+.status-box { 
+  padding: 26px 10px; 
+}
+
+/* CSS-only tabs using radio buttons */
+.tabs input[type="radio"] { 
+  display: none; 
+}
+
+.tab-labels { 
+  display: flex; 
+  border: 1px solid var(--border); 
+}
+
+.tab-labels label {
+  flex: 1;
+  text-align: center;
+  padding: 6px 0;
+  font-size: 13px;
+  background: #d0d0d0;
+  border-right: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.tab-labels label:last-child { 
+  border-right: none; 
+}
+
+.tab-panel { 
+  display: none; padding-top: 10px; 
+}
+
+#tab1:checked ~ .tab-labels label[for="tab1"],
+#tab2:checked ~ .tab-labels label[for="tab2"],
+#tab3:checked ~ .tab-labels label[for="tab3"] { background: #fff; }
+#tab1:checked ~ #panel1,
+#tab2:checked ~ #panel2,
+#tab3:checked ~ #panel3 { display: block; }
+
+.menu-item {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.cart-row { 
+  display: flex; 
+  justify-content: space-between; 
+  font-size: 14px; 
+  padding: 0 6px; 
+}
+
+.total { 
+  text-align: right; 
+  font-size: 14px; 
+}
+
+.actions { 
+  display: flex; 
+  justify-content: space-between; 
+}
+
+/******* Admin Dashboard *********/
+.admin-card { 
+  max-width: 900px; 
+}
+
+.admin-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.stats { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 12px; 
+  margin-top: 12px; 
+}
+
+.stats .box { 
+  text-align: left; 
+}
+
+.chart-title { 
+  text-align: center; 
+  font-size: 14px; 
+  margin-bottom: 8px; 
+}
+
+.bar-chart {
+  height: 160px;
+  border-left: 2px solid black;
+  border-bottom: 2px solid black;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  padding: 0 10px;
+}
+
+.bar-group { 
+  display: flex; 
+  align-items: flex-end; 
+}
+
+.bar { 
+  width: 24px; 
+  border: 1px solid black; }
+
+.bar.a { background: #fff; }
+.bar.b { background: #777; }
+
+.line-chart svg { 
+  width: 100%; 
+  height: 160px; 
+}
+
+.vendors-section { 
+  grid-column: 1 / 3; 
+}
+
+.balances-section { 
+  grid-column: 3; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 14px; 
+  align-items: flex-start; 
+}
+
+.balances-section .section-title { 
+  align-self: center; 
+}
+
+table { 
+  width: 100%; 
+  border-collapse: collapse; 
+  font-size: 12px; 
+  margin: 14px 0; 
+}
+
+th { 
+  background: #d3d3d3; 
+  font-weight: normal; 
+  text-align: left; 
+  padding: 6px; 
+  border: 1px solid var(--border); 
+}
+
+td { 
+  padding: 6px; 
+  border-left: 1px solid #ddd; 
+  border-right: 1px solid #ddd; 
+}
+
+tr:nth-child(even) td { 
+  background: #f0f0f0; }
+
+.row { 
+  display: flex; 
+  gap: 12px; 
+  align-items: center; 
+  flex-wrap: wrap; 
+}
+
+
+/******* Vendor Dashboard *********/
+.vendor-card { 
+  max-width: 560px; 
+}
+
+.vendor-body { 
+  padding: 8px; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 8px; 
+}
+
+.vendor-top { 
+  display: grid; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 8px; 
+  border: 1px solid var(--border); 
+}
+
+.order-list {
+  height: 280px;
+  overflow-y: auto;
+  padding: 6px;
+  font-size: 13px;
+}
+.order-list h3 { 
+  font-size: 13px; 
+  margin: 8px 0 4px; 
+}
+
+.order-item {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 8px;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+
+.order-item.selected { 
+  background: var(--selected); 
+}
+
+.order-detail { 
+  padding: 20px 8px; 
+  border-left: 1px solid var(--border); 
+}
+
+.order-banner {
+  background: var(--navy);
+  color: #fff;
+  text-align: center;
+  padding: 18px;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.split-btns { 
+  display: flex; 
+}
+
+.split-btns .btn { 
+  flex: 1; 
+  border-radius: 0; 
+}
+.split-btns .btn:last-child { 
+  background: var(--navy-dark); 
+}
+
+.vendor-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  border: 1px solid var(--border);
+  padding: 10px;
+  font-size: 14px;
+}
+
+.inventory-grid { 
+  display: grid; 
+  grid-template-columns: auto 50px auto 50px; 
+  gap: 6px 8px; 
+  align-items: center; 
+  margin-bottom: 8px; 
+}
+
+.inventory-grid input { 
+  width: 50px; 
+}
+
+.menu-controls { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 8px; 
+  align-items: flex-end; 
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 700px) {
+  .admin-body { 
+    grid-template-columns: 1fr; 
+  }
+
+  .vendors-section, .balances-section { 
+    grid-column: auto; 
+  }
+
+  .vendor-top, .vendor-bottom { 
+    grid-template-columns: 1fr; 
+  }
+
+  .order-detail { 
+    border-left: none;
+    border-top: 1px solid var(--border); 
+  }
+}
